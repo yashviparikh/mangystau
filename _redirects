@@ -1,0 +1,2 @@
+# Uncomment AFTER the custom domain works, so pages.dev duplicates redirect to the main site:
+# https://mangystau.pages.dev/* https://www.mangystau-india-travels.com/:splat 301
